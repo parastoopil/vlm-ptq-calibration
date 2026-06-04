@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vlm-ptq-calibration-lab"
+version = "0.1.0"
+description = "Calibration-aware PTQ experiments for CLIP-style vision-language models"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Project contributors"}]
+
+[tool.setuptools.packages.find]
+where = ["src"]

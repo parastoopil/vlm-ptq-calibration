@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data and model caches
+data/
+.cache/
+*.pt
+*.pth
+*.safetensors
+
+# Outputs
+results/*.json
+results/**/*.json
+results/*.csv
+results/**/*.csv
+
+# System
+.DS_Store

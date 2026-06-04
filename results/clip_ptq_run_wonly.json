@@ -1,0 +1,17 @@
+{
+  "accuracy_drop": -0.00390625,
+  "activation_bits": 8,
+  "activation_percentile": 99.9,
+  "calib_samples": 64,
+  "calibration_mode": "balanced",
+  "device": "cuda",
+  "estimated_model_size_mb_fp32": 577.0781211853027,
+  "estimated_model_size_mb_ptq": 224.73046875,
+  "eval_samples": 256,
+  "fp32_accuracy": 0.90234375,
+  "model_name": "openai/clip-vit-base-patch32",
+  "num_quantized_linear_layers": 146,
+  "ptq_accuracy": 0.90625,
+  "quantize_activations": false,
+  "weight_bits": 8
+}
